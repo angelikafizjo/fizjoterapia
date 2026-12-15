@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
-import { ArrowUpRight, Menu, X } from 'lucide-react'
+import { CalendarDays, Menu, X } from 'lucide-react'
 import { business } from '../data/business'
 import BookingLink from './booking/BookingLink'
 
 const navigation = [
+  { label: 'Strona główna', href: '#poczatek' },
   { label: 'O mnie', href: '#o-mnie' },
   { label: 'Usługi', href: '#uslugi' },
-  { label: 'Pakiety', href: '#pakiety' },
-  { label: 'Jak wygląda współpraca', href: '#wspolpraca' },
+  { label: 'Pakiety zabiegów', href: '#pakiety' },
   { label: 'Kontakt', href: '#kontakt' },
 ]
 
@@ -39,11 +39,13 @@ function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="header-inner">
         <a className="brand" href="#poczatek" onClick={closeMenu} aria-label={`${business.businessName} — strona główna`}>
-          <img
-            className="brand-logo"
-            src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
-            alt={`${business.professionalName} — Fizjoterapia`}
-          />
+          <span className="brand-mark">
+            <img
+              className="brand-logo"
+              src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
+              alt={`${business.professionalName} — floralny symbol fizjoterapii`}
+            />
+          </span>
         </a>
         <nav id="mobile-navigation" className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Nawigacja główna">
           {navigation.map((item) => (
@@ -53,7 +55,7 @@ function Header() {
           ))}
         </nav>
         <BookingLink className="button button-primary header-cta">
-          Umów wizytę <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
+          Umów wizytę <CalendarDays size={16} strokeWidth={1.8} aria-hidden="true" />
         </BookingLink>
         <button
           className="menu-toggle"

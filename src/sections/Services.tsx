@@ -6,7 +6,7 @@ function Services() {
       <div className="section-shell services-layout">
         <div className="services-intro" data-reveal>
           <p className="eyebrow">Oferta</p>
-          <h2 className="section-title">Przestrzeń dla Twojego ruchu.</h2>
+          <h2 className="section-title">Usługi</h2>
           <p className="section-lead">
             Terapie dobierane indywidualnie do potrzeb, historii zdrowia i aktualnego komfortu.
           </p>

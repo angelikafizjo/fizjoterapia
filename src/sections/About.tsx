@@ -1,4 +1,4 @@
-import { HeartHandshake, Sparkles } from 'lucide-react'
+import { ArrowDown, HeartHandshake, Sparkles } from 'lucide-react'
 import { business } from '../data/business'
 
 function About() {
@@ -9,21 +9,18 @@ function About() {
           <img
             className="about-image"
             src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85"
-            alt="Zdjęcie poglądowe: zajęcia ruchowe w jasnym studiu"
+            alt="Zdjęcie poglądowe osoby wykonującej ćwiczenia ruchowe"
             loading="lazy"
           />
         </div>
         <div className="about-copy" data-reveal>
           <p className="eyebrow">Poznajmy się</p>
           <h2 className="section-title">Cześć, jestem Angelika.</h2>
-          {business.biography.map((paragraph) => (
-            <p className="about-description" key={paragraph}>{paragraph}</p>
-          ))}
           <p className="about-description">
-            Główne obszary mojej pracy: {business.practiceAreas.join(', ')}.
+            Jestem mgr Angelika Pawluk – fizjoterapeutka z blisko 10-letnim doświadczeniem. Ukończyłam Wyższą Szkołę Fizjoterapii na jednolitych studiach magisterskich.
           </p>
           <p className="about-description">
-            Dodatkowe szkolenia: {business.additionalTraining.join(', ')}.
+            Specjalizuję się w fizjoterapii ortopedycznej, przeciwbólowej oraz masażu leczniczym. Stale poszerzam swoje kompetencje również poprzez szkolenia z zakresu FOI i pinoterapii.
           </p>
           <div className="about-values">
             <div className="about-value">
@@ -36,6 +33,9 @@ function About() {
             </div>
           </div>
           <p className="about-description">{business.patientApproach[2]}</p>
+          <a className="button button-outline about-cta" href="#wspolpraca">
+            Dowiedz się więcej <ArrowDown size={15} aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>
