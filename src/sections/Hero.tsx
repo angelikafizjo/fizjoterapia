@@ -1,5 +1,6 @@
 import { ArrowDown, CalendarDays, Flower2, HandHeart, HeartPulse, Leaf, Sparkles, UserRound } from 'lucide-react'
 import BookingLink from '../components/booking/BookingLink'
+import ruchZdjecie from '../assets/images/ruch-zdjecie.jpeg'
 
 const benefits = [
   { label: 'Profesjonalna opieka', Icon: HeartPulse },
@@ -32,7 +33,7 @@ function Hero() {
         <div className="hero-image-wrap" data-reveal>
           <img
             className="hero-image"
-            src="/images/ruch-zdjecie.jpeg"
+            src={ruchZdjecie}
             alt="Fizjoterapeutka prowadząca ćwiczenie ruchowe i oceniająca kolano pacjentki"
           />
           <span className="hero-image-frame" aria-hidden="true" />

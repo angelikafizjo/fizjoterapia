@@ -1,5 +1,6 @@
 import { ArrowDown, HeartHandshake, Sparkles } from 'lucide-react'
 import { business } from '../data/business'
+import osobaImage from '../assets/images/osoba.jpg'
 
 function About() {
   return (
@@ -8,7 +9,7 @@ function About() {
         <div className="about-image-wrap" data-reveal>
           <img
             className="about-image"
-            src="/images/osoba.jpg"
+            src={osobaImage}
             alt="Fizjoterapeutka w gabinecie rehabilitacyjnym trzymająca piłkę do ćwiczeń"
             loading="lazy"
           />
