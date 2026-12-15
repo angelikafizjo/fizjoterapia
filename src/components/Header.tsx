@@ -39,13 +39,11 @@ function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="header-inner">
         <a className="brand" href="#poczatek" onClick={closeMenu} aria-label={`${business.businessName} — strona główna`}>
-          <span className="brand-mark">
-            <img
-              className="brand-logo"
-              src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
-              alt={`${business.professionalName} — floralny symbol fizjoterapii`}
-            />
-          </span>
+          <img
+            className="brand-logo"
+            src={`${import.meta.env.BASE_URL}images/logo-header.jpg`}
+            alt={`Logo ${business.businessName} — kwiaty i kręgosłup`}
+          />
         </a>
         <nav id="mobile-navigation" className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Nawigacja główna">
           {navigation.map((item) => (

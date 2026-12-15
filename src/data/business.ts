@@ -174,11 +174,11 @@ export const business: BusinessConfig = {
         "Masaż bańką chińską to intensywny masaż podciśnieniowy, który pobudza mikrokrążenie i wspomaga poprawę elastyczności oraz jędrności skóry. Jest szczególnie popularny w pielęgnacji ud, pośladków, brzucha i innych obszarów wymagających ujędrnienia. Regularnie wykonywany może wspierać poprawę wyglądu skóry i zmniejszać widoczność cellulitu.",
     },
     {
-      title: "Masaż dla kobiet w ciąży",
+      title: "Masaż leczniczy dla kobiet w ciąży",
       duration: "45 minut",
       price: 160,
       description:
-        "Masaż dla kobiet w ciąży to delikatny, relaksujący zabieg dostosowany do potrzeb przyszłej mamy. Pomaga zmniejszyć napięcie mięśniowe, odciążyć plecy, złagodzić uczucie ciężkości nóg i zapewnić chwilę odprężenia. Masaż wykonywany jest z zachowaniem szczególnych zasad bezpieczeństwa, w odpowiedniej pozycji i po uwzględnieniu przebiegu ciąży oraz ewentualnych przeciwwskazań.",
+        "Masaż leczniczy dla kobiet w ciąży to delikatny, relaksujący zabieg dostosowany do potrzeb przyszłej mamy. Pomaga zmniejszyć napięcie mięśniowe, odciążyć plecy, złagodzić uczucie ciężkości nóg i zapewnić chwilę odprężenia. Masaż wykonywany jest z zachowaniem szczególnych zasad bezpieczeństwa, w odpowiedniej pozycji i po uwzględnieniu przebiegu ciąży oraz ewentualnych przeciwwskazań.",
     },
     {
       title: "Masaż twarzy",
