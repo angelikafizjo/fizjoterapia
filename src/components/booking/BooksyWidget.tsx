@@ -28,13 +28,16 @@ function BooksyWidget() {
       <p className="booksy-message" role="status">
         {hasUnverifiedUrl
           ? 'Link do rezerwacji Booksy wymaga weryfikacji. Skontaktuj się e-mail, aby ustalić termin.'
-          : 'Rezerwacja online przez Booksy będzie dostępna wkrótce.'}
+          : 'Rezerwacja online przez Booksy nie jest obecnie skonfigurowana.'}
       </p>
       <p className="booksy-note">
         Oficjalny widget Booksy zostanie osadzony dopiero po otrzymaniu kodu.
       </p>
       <a className="contact-email" href={`mailto:${business.email}`}>
         Napisz e-mail, aby zapytać o termin
+      </a>
+      <a className="contact-email" href={`tel:+48${business.phoneNumber}`}>
+        Zadzwoń: {business.phoneDisplay}
       </a>
     </div>
   )

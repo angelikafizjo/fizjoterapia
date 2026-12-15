@@ -7,6 +7,7 @@ const structuredData = {
   name: business.businessName,
   url: business.websiteUrl,
   email: business.email,
+  telephone: `+48${business.phoneNumber}`,
   logo: business.logoUrl,
   address: {
     '@type': 'PostalAddress',
@@ -16,6 +17,24 @@ const structuredData = {
     addressRegion: business.address.region,
     addressCountry: business.address.countryCode,
   },
+  openingHoursSpecification: business.openingHours
+    .filter((entry) => entry.status === 'potwierdzone')
+    .map((entry) => {
+      const dayMap = {
+        Wtorek: 'Tuesday',
+        Środa: 'Wednesday',
+        Czwartek: 'Thursday',
+        Piątek: 'Friday',
+      } as const
+      const day = dayMap[entry.day as keyof typeof dayMap]
+
+      return {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: `https://schema.org/${day}`,
+        opens: entry.opens,
+        closes: entry.closes,
+      }
+    }),
 }
 
 function LocalBusinessSchema() {

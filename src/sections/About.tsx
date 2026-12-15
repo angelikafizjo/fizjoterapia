@@ -1,4 +1,5 @@
 import { HeartHandshake, Sparkles } from 'lucide-react'
+import { business } from '../data/business'
 
 function About() {
   return (
@@ -15,24 +16,19 @@ function About() {
         <div className="about-copy" data-reveal>
           <p className="eyebrow">Poznajmy się</p>
           <h2 className="section-title">Cześć, jestem Angelika.</h2>
-          <p className="about-description">
-            Jestem fizjoterapeutką i zależy mi na tym, by każda osoba czuła się
-            wysłuchana oraz zaopiekowana. Współpracę zaczynam od poznania Twoich
-            potrzeb — bez pośpiechu i z uważnością na Twój komfort.
-          </p>
+          {business.biography.map((paragraph) => (
+            <p className="about-description" key={paragraph}>{paragraph}</p>
+          ))}
           <div className="about-values">
             <div className="about-value">
               <HeartHandshake size={20} strokeWidth={1.6} aria-hidden="true" />
-              <span><strong>Indywidualnie</strong>Plan dopasowany do Ciebie.</span>
+              <span><strong>Indywidualnie</strong>{business.patientApproach[0]}</span>
             </div>
             <div className="about-value">
               <Sparkles size={20} strokeWidth={1.6} aria-hidden="true" />
-              <span><strong>Uważnie</strong>W Twoim tempie i z troską.</span>
+              <span><strong>Uważnie</strong>{business.patientApproach[1]}</span>
             </div>
           </div>
-          <p className="placeholder-note">
-            Biogram, wykształcenie i kwalifikacje zawodowe — do uzupełnienia przez Angelikę.
-          </p>
         </div>
       </div>
     </section>

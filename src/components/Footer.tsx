@@ -3,6 +3,7 @@ import { business } from '../data/business'
 const footerNavigation = [
   { label: 'O mnie', href: '#o-mnie' },
   { label: 'Usługi', href: '#uslugi' },
+  { label: 'Pakiety', href: '#pakiety' },
   { label: 'Współpraca', href: '#wspolpraca' },
   { label: 'Kontakt', href: '#kontakt' },
 ]
@@ -22,6 +23,12 @@ function Footer() {
                 alt={`${business.professionalName} — Fizjoterapia`}
               />
             </a>
+            <span className="footer-address">
+              {business.address.streetAddress}, {business.address.postalCode} {business.address.city}, {business.locationLevel}
+            </span>
+            <a className="footer-contact" href={`tel:+48${business.phoneNumber}`}>
+              {business.phoneDisplay}
+            </a>
             <a className="footer-contact" href={`mailto:${business.email}`}>
               {business.email}
             </a>
@@ -34,13 +41,7 @@ function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© {copyrightYear} {business.businessName}</span>
-          <a className="footer-privacy" href="#polityka-prywatnosci">
-            Polityka prywatności
-          </a>
         </div>
-        <p id="polityka-prywatnosci" className="privacy-placeholder">
-          Treść polityki prywatności do uzupełnienia przed publikacją.
-        </p>
       </div>
     </footer>
   )

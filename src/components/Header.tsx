@@ -6,6 +6,7 @@ import BookingLink from './booking/BookingLink'
 const navigation = [
   { label: 'O mnie', href: '#o-mnie' },
   { label: 'Usługi', href: '#uslugi' },
+  { label: 'Pakiety', href: '#pakiety' },
   { label: 'Jak wygląda współpraca', href: '#wspolpraca' },
   { label: 'Kontakt', href: '#kontakt' },
 ]

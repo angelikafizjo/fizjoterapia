@@ -8,6 +8,7 @@ import Process from './sections/Process'
 import Contact from './sections/Contact'
 import BookingSection from './components/booking/BookingSection'
 import LocalBusinessSchema from './components/LocalBusinessSchema'
+import Packages from './sections/Packages'
 import './App.css'
 
 function App() {
@@ -40,6 +41,7 @@ function App() {
         <Hero />
         <About />
         <Services />
+        <Packages />
         <Process />
         <BookingSection />
         <Contact />

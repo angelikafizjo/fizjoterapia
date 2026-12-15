@@ -25,8 +25,8 @@ function Hero() {
             <BookingLink className="button button-primary">
               Umów wizytę <ArrowUpRight size={16} aria-hidden="true" />
             </BookingLink>
-            <a className="button button-outline" href="#o-mnie">
-              Poznaj mnie <ArrowDown size={15} aria-hidden="true" />
+            <a className="button button-outline" href="#uslugi">
+              Poznaj ofertę <ArrowDown size={15} aria-hidden="true" />
             </a>
           </div>
         </div>
