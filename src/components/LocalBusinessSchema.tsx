@@ -9,6 +9,11 @@ const structuredData = {
   email: business.email,
   telephone: `+48${business.phoneNumber}`,
   logo: business.logoUrl,
+  description: [
+    ...business.biography,
+    `Główne obszary pracy: ${business.practiceAreas.join(', ')}.`,
+    `Dodatkowe szkolenia: ${business.additionalTraining.join(', ')}.`,
+  ].join(' '),
   address: {
     '@type': 'PostalAddress',
     streetAddress: business.address.streetAddress,

@@ -19,6 +19,12 @@ function About() {
           {business.biography.map((paragraph) => (
             <p className="about-description" key={paragraph}>{paragraph}</p>
           ))}
+          <p className="about-description">
+            Główne obszary mojej pracy: {business.practiceAreas.join(', ')}.
+          </p>
+          <p className="about-description">
+            Dodatkowe szkolenia: {business.additionalTraining.join(', ')}.
+          </p>
           <div className="about-values">
             <div className="about-value">
               <HeartHandshake size={20} strokeWidth={1.6} aria-hidden="true" />
@@ -29,6 +35,7 @@ function About() {
               <span><strong>Uważnie</strong>{business.patientApproach[1]}</span>
             </div>
           </div>
+          <p className="about-description">{business.patientApproach[2]}</p>
         </div>
       </div>
     </section>
