@@ -81,7 +81,7 @@ const address: BusinessAddress = {
   countryCode: "PL",
 };
 
-const websiteUrl = "https://grzegorzpawluk.github.io/fizjoterapia-angelika/";
+const websiteUrl = "https://angelikafizjo.github.io/fizjoterapia/";
 const mapsSearch = new URL("https://www.google.com/maps/search/");
 mapsSearch.searchParams.set("api", "1");
 mapsSearch.searchParams.set(
