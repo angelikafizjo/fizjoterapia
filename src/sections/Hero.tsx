@@ -32,8 +32,8 @@ function Hero() {
         <div className="hero-image-wrap" data-reveal>
           <img
             className="hero-image"
-            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1400&q=85"
-            alt="Zdjęcie poglądowe przedstawiające ćwiczenia ruchowe"
+            src="/images/ruch-zdjecie.jpeg"
+            alt="Fizjoterapeutka prowadząca ćwiczenie ruchowe i oceniająca kolano pacjentki"
           />
           <span className="hero-image-frame" aria-hidden="true" />
           <Flower2 className="hero-bloom" aria-hidden="true" />

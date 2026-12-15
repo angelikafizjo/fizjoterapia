@@ -8,8 +8,8 @@ function About() {
         <div className="about-image-wrap" data-reveal>
           <img
             className="about-image"
-            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85"
-            alt="Zdjęcie poglądowe osoby wykonującej ćwiczenia ruchowe"
+            src="/images/osoba.jpg"
+            alt="Fizjoterapeutka w gabinecie rehabilitacyjnym trzymająca piłkę do ćwiczeń"
             loading="lazy"
           />
         </div>
