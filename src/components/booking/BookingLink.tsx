@@ -7,7 +7,7 @@ type BookingLinkProps = {
 
 function BookingLink({ className, children }: BookingLinkProps) {
   return (
-    <a className={className} href="#booksy-widget">
+    <a className={className} href="#rezerwacja">
       {children}
     </a>
   )

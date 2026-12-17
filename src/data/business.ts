@@ -208,29 +208,29 @@ export const business: BusinessConfig = {
   ],
   packages: [
     {
-      title: "Masaż leczniczy 30 min – pakiet 4+1",
+      title: "Pakiet 4+1 – Masaż leczniczy 30 min",
       price: 440,
       hasFourPlusOnePromotion: true,
     },
     {
-      title: "Masaż leczniczy 55 min – pakiet 4+1",
+      title: "Pakiet 4+1 – Masaż leczniczy 55 min",
       price: 720,
       hasFourPlusOnePromotion: true,
     },
     {
-      title: "Drenaż limfatyczny 45 min – pakiet 4+1",
+      title: "Pakiet 4+1 – Drenaż limfatyczny 45 min",
       price: 640,
       hasFourPlusOnePromotion: true,
     },
     {
-      title: "Masaż terapeutyczny pleców 45 min – 3 zabiegi",
+      title: "Pakiet x3 – Masaż terapeutyczny pleców 45 min",
       price: 480,
       hasFourPlusOnePromotion: false,
       treatmentCount: 3,
     },
     {
-      title: "Masaż ujędrniający bańką chińską 50 min – pakiet 4+1",
-      price: 690,
+      title: "Pakiet 4+1 – Masaż ujędrniający bańką chińską 50 min",
+      price: 680,
       hasFourPlusOnePromotion: true,
     },
   ],

@@ -20,7 +20,7 @@ function Packages() {
               <p className="package-price">{item.price} PLN</p>
               <p className="package-terms">
                 {item.hasFourPlusOnePromotion
-                  ? `${bookingPolicy.fourPlusOne.totalTreatments} zabiegów: ${bookingPolicy.fourPlusOne.paidTreatments} płatne, ${bookingPolicy.fourPlusOne.freeTreatmentNumber} zabieg gratis.`
+                  ? `${bookingPolicy.fourPlusOne.totalTreatments} zabiegów: ${bookingPolicy.fourPlusOne.paidTreatments} płatne i ${bookingPolicy.fourPlusOne.totalTreatments - bookingPolicy.fourPlusOne.paidTreatments} gratis.`
                   : `Pakiet obejmuje ${item.treatmentCount} zabiegi.`}
               </p>
               <p className="package-validity">
