@@ -1,5 +1,11 @@
 # React + TypeScript + Vite
 
+## Prerendering i publikacja
+
+`npm run build` buduje aplikację Vite, a następnie zapisuje render React w `dist/index.html`. W produkcji klient React nawodnia ten HTML, a widget Booksy uruchamia się po stronie przeglądarki. Nie jest potrzebna dodatkowa zależność do prerenderingu.
+
+Workflow GitHub Actions buduje stronę z brancha `master` z bazą `/fizjoterapia/`. Wygenerowany HTML można sprawdzić w `dist/index.html`; powinien zawierać treść strony i dane strukturalne przed uruchomieniem JavaScriptu.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
