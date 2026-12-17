@@ -1019,6 +1019,16 @@ p {
   }
 }
 
+body .booksy-widget-dialog {
+  position: fixed !important;
+  top: 12px !important;
+  max-height: calc(100vh - 24px) !important;
+  max-height: calc(100dvh - 24px) !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
 @media (max-width: 700px) {
   html {
     scroll-padding-top: 76px;

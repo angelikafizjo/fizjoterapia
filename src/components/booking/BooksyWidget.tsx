@@ -6,6 +6,14 @@ type WidgetStatus = 'loading' | 'ready' | 'error'
 
 let booksyScriptPromise: Promise<void> | undefined
 
+function isBooksyDialog(node: Node): boolean {
+  return (
+    node instanceof HTMLElement &&
+    (node.matches('.booksy-widget-dialog') ||
+      node.querySelector('.booksy-widget-dialog') !== null)
+  )
+}
+
 function loadBooksyScript(container: HTMLDivElement): Promise<void> {
   if (booksyScriptPromise) return booksyScriptPromise
 
@@ -84,9 +92,108 @@ function BooksyWidget() {
     }
   }, [])
 
+  useEffect(() => {
+    const container = widgetContainer.current
+    if (status !== 'ready' || !container) return
+
+    let openingScrollPosition: { left: number; top: number } | undefined
+    let activeScrollPosition: { left: number; top: number } | undefined
+    let userScrolledPage = false
+
+    const rememberScrollPosition = (event: MouseEvent) => {
+      if (
+        event.target instanceof Element &&
+        event.target.closest('.booksy-widget-button')
+      ) {
+        const widgetTop = container.getBoundingClientRect().top
+        const scrollPaddingTop =
+          Number.parseFloat(
+            window.getComputedStyle(document.documentElement).scrollPaddingTop,
+          ) || 0
+        openingScrollPosition = {
+          left: window.scrollX,
+          top: window.scrollY + widgetTop - scrollPaddingTop,
+        }
+      }
+    }
+
+    const stopWatchingPageScroll = () => {
+      window.removeEventListener('scroll', restorePagePosition)
+      window.removeEventListener('wheel', stopAfterUserScroll)
+      window.removeEventListener('touchmove', stopAfterUserScroll)
+      window.removeEventListener('pointerdown', stopAfterUserScroll)
+      window.removeEventListener('keydown', stopOnScrollKey)
+    }
+
+    const stopAfterUserScroll = () => {
+      userScrolledPage = true
+      stopWatchingPageScroll()
+    }
+
+    const restorePagePosition = () => {
+      if (!activeScrollPosition || userScrolledPage) return
+
+      const positionChanged =
+        Math.abs(window.scrollX - activeScrollPosition.left) > 40 ||
+        Math.abs(window.scrollY - activeScrollPosition.top) > 40
+      if (positionChanged) {
+        window.scrollTo({ ...activeScrollPosition, behavior: 'instant' })
+      }
+    }
+
+    const stopOnScrollKey = (event: KeyboardEvent) => {
+      if (
+        ['ArrowDown', 'ArrowUp', 'End', 'Home', 'PageDown', 'PageUp', ' '].includes(
+          event.key,
+        )
+      ) {
+        stopAfterUserScroll()
+      }
+    }
+
+    const observer = new MutationObserver((records) => {
+      for (const record of records) {
+        if (Array.from(record.addedNodes).some(isBooksyDialog)) {
+          activeScrollPosition = openingScrollPosition
+          openingScrollPosition = undefined
+          userScrolledPage = false
+          if (activeScrollPosition) {
+            window.addEventListener('scroll', restorePagePosition, {
+              passive: true,
+            })
+            window.addEventListener('wheel', stopAfterUserScroll, {
+              passive: true,
+            })
+            window.addEventListener('touchmove', stopAfterUserScroll, {
+              passive: true,
+            })
+            window.addEventListener('pointerdown', stopAfterUserScroll)
+            window.addEventListener('keydown', stopOnScrollKey)
+          }
+        }
+
+        if (Array.from(record.removedNodes).some(isBooksyDialog)) {
+          restorePagePosition()
+          activeScrollPosition = undefined
+          stopWatchingPageScroll()
+        }
+      }
+    })
+
+    container.addEventListener('click', rememberScrollPosition, true)
+    observer.observe(document.body, { childList: true })
+
+    return () => {
+      container.removeEventListener('click', rememberScrollPosition, true)
+      observer.disconnect()
+      stopWatchingPageScroll()
+    }
+  }, [status])
+
   return (
     <div className="booksy-widget">
       <div
+        id="booksy-widget"
         ref={widgetContainer}
         className="booksy-widget-embed"
         aria-label="Widget rezerwacji Booksy"
