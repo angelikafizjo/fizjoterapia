@@ -41,7 +41,7 @@ function Packages() {
               <Fragment key={method}>
                 {index > 0 && (index === phoneMethodIndex ? " lub " : ", ")}
                 {method === "Booksy" ? (
-                  "za pośrednictwem Booksy (gdy rezerwacja będzie dostępna)"
+                  "za pośrednictwem Booksy"
                 ) : (
                   <>
                     telefonicznie pod numerem{" "}

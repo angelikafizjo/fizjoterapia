@@ -57,6 +57,7 @@ export type BusinessConfig = {
   websiteUrl: string;
   logoUrl: string;
   googleMapsSearchUrl: string;
+  booksyWidgetScriptUrl: string;
   booksyBookingUrl: string;
   phoneNumber: string;
   phoneDisplay: string;
@@ -98,7 +99,10 @@ export const business: BusinessConfig = {
   websiteUrl,
   logoUrl: `${websiteUrl}images/logo-angelika.png`,
   googleMapsSearchUrl: mapsSearch.toString(),
-  booksyBookingUrl: "",
+  booksyWidgetScriptUrl:
+    "https://booksy.com/widget/code.js?id=369542&country=pl&lang=pl",
+  booksyBookingUrl:
+    "https://booksy.com/pl-pl/369542_fizjoterapia-angelika-pawluk_fizjoterapia_13750_wroclaw",
   phoneNumber: "724505388",
   phoneDisplay: "724 505 388",
   openingHours: [

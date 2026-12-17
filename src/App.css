@@ -707,24 +707,59 @@ p {
 }
 
 .booksy-widget {
+  min-width: 0;
   padding: 28px;
   border: 1px solid var(--color-border);
+  border-radius: 20px;
   background: var(--color-background);
 }
 
-.booksy-message {
-  margin-bottom: 12px;
-  color: var(--color-primary);
-  font-size: 15px;
-  font-weight: 600;
+.booksy-widget-embed {
+  width: 100%;
+  min-width: 0;
+  min-height: 70px;
+}
+
+.booksy-status {
+  margin: 0 0 12px;
+  color: var(--color-text-muted);
+  font-size: 13px;
   line-height: 1.65;
 }
 
+.booksy-fallback {
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
 .booksy-note {
-  margin-bottom: 20px;
+  margin: 0 0 18px;
   color: var(--color-text-muted);
   font-size: 13px;
   line-height: 1.75;
+}
+
+.booksy-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+}
+
+.booksy-phone {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.booksy-phone:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .contact-business-name {
@@ -969,6 +1004,18 @@ p {
 
   .about-image {
     height: 442px;
+  }
+}
+
+@media (max-width: 800px) {
+  body .booksy-widget-dialog {
+    width: calc(100vw - 32px) !important;
+    max-width: 770px !important;
+  }
+
+  body .booksy-widget-dialog iframe {
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
 
@@ -1242,6 +1289,11 @@ p {
 
   .booksy-widget {
     padding: 22px;
+  }
+
+  .booksy-fallback-actions {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .contact-title {
