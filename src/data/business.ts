@@ -30,6 +30,7 @@ export type Service = {
 
 export type TreatmentPackage = {
   title: string;
+  serviceTitle: string;
   price: number;
   note?: string;
   hasFourPlusOnePromotion: boolean;
@@ -209,27 +210,32 @@ export const business: BusinessConfig = {
   packages: [
     {
       title: "Pakiet 4+1 – Masaż leczniczy 30 min",
+      serviceTitle: "Masaż leczniczy częściowy",
       price: 440,
       hasFourPlusOnePromotion: true,
     },
     {
       title: "Pakiet 4+1 – Masaż leczniczy 55 min",
+      serviceTitle: "Masaż leczniczy całościowy",
       price: 720,
       hasFourPlusOnePromotion: true,
     },
     {
       title: "Pakiet 4+1 – Drenaż limfatyczny 45 min",
+      serviceTitle: "Drenaż limfatyczny",
       price: 640,
       hasFourPlusOnePromotion: true,
     },
     {
       title: "Pakiet x3 – Masaż terapeutyczny pleców 45 min",
+      serviceTitle: "Masaż terapeutyczny pleców",
       price: 480,
       hasFourPlusOnePromotion: false,
       treatmentCount: 3,
     },
     {
       title: "Pakiet 4+1 – Masaż ujędrniający bańką chińską 50 min",
+      serviceTitle: "Masaż ujędrniający bańką chińską",
       price: 680,
       hasFourPlusOnePromotion: true,
     },

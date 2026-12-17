@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "data_updated_at": "2026-12-17T22:32:12.183Z",
+  "business": {
+    "name": "Fizjoterapia Angelika Pawluk",
+    "practice_areas": [
+      "Fizjoterapia ortopedyczna",
+      "Fizjoterapia przeciwbólowa",
+      "Masaż leczniczy"
+    ],
+    "patient_approach": [
+      "Dopasowuję leczenie do potrzeb pacjenta i jego historii medycznej.",
+      "Słucham uważnie i staram się zrozumieć oczekiwania oraz przyczyny problemu.",
+      "Łączę wiedzę zawodową, doświadczenie i indywidualne podejście."
+    ]
+  },
+  "contact": {
+    "phone": "724 505 388",
+    "email": "angelikapawlukfizjo@gmail.com",
+    "booking_url": "https://booksy.com/pl-pl/369542_fizjoterapia-angelika-pawluk_fizjoterapia_13750_wroclaw"
+  },
+  "location": {
+    "street_address": "ul. L. Rydygiera 5",
+    "postal_code": "50-248",
+    "city": "Wrocław",
+    "country": "Poland",
+    "floor": "parter",
+    "confirmed_opening_hours": [
+      {
+        "day": "Wtorek",
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      {
+        "day": "Środa",
+        "opens": "12:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Czwartek",
+        "opens": "14:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Piątek",
+        "opens": "13:00",
+        "closes": "18:00"
+      }
+    ]
+  },
+  "professional": {
+    "name": "mgr Angelika Pawluk",
+    "biography": [
+      "Jestem mgr fizjoterapii i mam blisko 10 lat doświadczenia.",
+      "Ukończyłam jednolite studia magisterskie na kierunku fizjoterapia w Wyższej Szkole Fizjoterapii.",
+      "W swojej pracy łączę wiedzę, doświadczenie i zaangażowanie, szukając przyczyn problemu, a nie skupiając się wyłącznie na łagodzeniu objawów."
+    ],
+    "additional_training": [
+      "FOI",
+      "Pinoterapia"
+    ]
+  },
+  "services": [
+    {
+      "name": "Masaż leczniczy całościowy",
+      "duration_minutes": 55,
+      "price": 180,
+      "currency": "PLN",
+      "description": "Masaż leczniczy całościowy, którego celem jest zmniejszenie dolegliwości bólowych, rozluźnienie napiętych mięśni oraz poprawa funkcjonowania organizmu. Pomaga przy bólach, napięciach mięśniowych i przeciążeniach wynikających z codziennego trybu życia. Indywidualnie dobrane techniki masażu wspierają regenerację, poprawiają krążenie i przywracają komfort ruchu."
+    },
+    {
+      "name": "Masaż leczniczy częściowy",
+      "duration_minutes": 30,
+      "price": 110,
+      "currency": "PLN",
+      "description": "Masaż leczniczy częściowy, którego celem jest zmniejszenie dolegliwości bólowych, rozluźnienie napiętych mięśni oraz poprawa funkcjonowania organizmu. Pomaga przy bólach, napięciach mięśniowych i przeciążeniach wynikających z codziennego trybu życia. Indywidualnie dobrane techniki masażu wspierają regenerację, poprawiają krążenie i przywracają komfort ruchu."
+    },
+    {
+      "name": "Masaż terapeutyczny pleców",
+      "duration_minutes": 45,
+      "price": 180,
+      "currency": "PLN",
+      "description": "Masaż terapeutyczny pleców skupia się na redukcji napięć mięśniowych oraz łagodzeniu bólu w obrębie kręgosłupa, karku i barków. Jest szczególnie polecany osobom prowadzącym siedzący tryb życia, odczuwającym sztywność pleców lub przeciążenie mięśni. Odpowiednio dobrane techniki pomagają rozluźnić tkanki, poprawić ruchomość i przynieść ulgę."
+    },
+    {
+      "name": "Masaż leczniczy stóp",
+      "duration_minutes": 40,
+      "price": 150,
+      "currency": "PLN",
+      "description": "Masaż leczniczy stóp to zabieg ukierunkowany na rozluźnienie tkanek, poprawę miejscowego krążenia oraz zmniejszenie napięcia i dyskomfortu. Może przynieść ulgę zmęczonym, obolałym stopom, szczególnie po długotrwałym staniu, chodzeniu lub intensywnym wysiłku. To doskonały sposób na regenerację i przywrócenie lekkości stopom."
+    },
+    {
+      "name": "Drenaż limfatyczny",
+      "duration_minutes": 45,
+      "price": 160,
+      "currency": "PLN",
+      "description": "Drenaż limfatyczny to delikatny zabieg polegający na wykonywaniu odpowiednio dobranych, rytmicznych ruchów, które wspomagają przepływ limfy. Pomaga zmniejszać obrzęki, uczucie ciężkości nóg oraz wspiera naturalne procesy usuwania nadmiaru płynów z tkanek. Zabieg wykonywany jest z uwzględnieniem indywidualnych potrzeb i wskazań zdrowotnych."
+    },
+    {
+      "name": "Masaż ujędrniający bańką chińską",
+      "duration_minutes": 50,
+      "price": 170,
+      "currency": "PLN",
+      "description": "Masaż bańką chińską to intensywny masaż podciśnieniowy, który pobudza mikrokrążenie i wspomaga poprawę elastyczności oraz jędrności skóry. Jest szczególnie popularny w pielęgnacji ud, pośladków, brzucha i innych obszarów wymagających ujędrnienia. Regularnie wykonywany może wspierać poprawę wyglądu skóry i zmniejszać widoczność cellulitu."
+    },
+    {
+      "name": "Masaż leczniczy dla kobiet w ciąży",
+      "duration_minutes": 45,
+      "price": 160,
+      "currency": "PLN",
+      "description": "Masaż leczniczy dla kobiet w ciąży to delikatny, relaksujący zabieg dostosowany do potrzeb przyszłej mamy. Pomaga zmniejszyć napięcie mięśniowe, odciążyć plecy, złagodzić uczucie ciężkości nóg i zapewnić chwilę odprężenia. Masaż wykonywany jest z zachowaniem szczególnych zasad bezpieczeństwa, w odpowiedniej pozycji i po uwzględnieniu przebiegu ciąży oraz ewentualnych przeciwwskazań."
+    },
+    {
+      "name": "Masaż twarzy",
+      "duration_minutes": 30,
+      "price": 120,
+      "currency": "PLN",
+      "description": "Masaż twarzy to specjalistyczny zabieg manualny, którego celem jest zmniejszenie napięcia mięśni, poprawa ruchomości tkanek oraz wspomaganie regeneracji i prawidłowego funkcjonowania struktur twarzy."
+    },
+    {
+      "name": "Terapia blizny",
+      "duration_minutes": 30,
+      "price": 110,
+      "currency": "PLN",
+      "description": "Terapia blizny to indywidualnie dobrana praca z tkanką bliznowatą, której celem jest poprawa jej elastyczności, przesuwalności i funkcjonowania. Odpowiednie techniki manualne pomagają zmniejszyć uczucie ciągnięcia, napięcia i dyskomfortu w okolicy blizny. Terapia może być stosowana między innymi po cesarskim cięciu, zabiegach chirurgicznych, urazach i innych uszkodzeniach skóry oraz tkanek."
+    },
+    {
+      "name": "Fizjoterapia",
+      "duration_minutes": 50,
+      "price": 200,
+      "currency": "PLN",
+      "description": "Fizjoterapia to kompleksowa forma terapii, której celem jest przywracanie sprawności, poprawa ruchomości oraz zmniejszanie dolegliwości bólowych. Obejmuje indywidualnie dobrane metody pracy, takie jak terapia manualna, ćwiczenia lecznicze i techniki wspomagające regenerację. Pomaga w powrocie do aktywności po urazach, operacjach oraz w przypadku przewlekłych dolegliwości układu ruchu."
+    }
+  ],
+  "packages": [
+    {
+      "name": "Pakiet 4+1 – Masaż leczniczy 30 min",
+      "service_name": "Masaż leczniczy częściowy",
+      "treatment_duration_minutes": 30,
+      "treatment_count": 5,
+      "paid_treatment_count": 4,
+      "free_treatment_count": 1,
+      "total_price": 440,
+      "currency": "PLN",
+      "validity_months": 3
+    },
+    {
+      "name": "Pakiet 4+1 – Masaż leczniczy 55 min",
+      "service_name": "Masaż leczniczy całościowy",
+      "treatment_duration_minutes": 55,
+      "treatment_count": 5,
+      "paid_treatment_count": 4,
+      "free_treatment_count": 1,
+      "total_price": 720,
+      "currency": "PLN",
+      "validity_months": 3
+    },
+    {
+      "name": "Pakiet 4+1 – Drenaż limfatyczny 45 min",
+      "service_name": "Drenaż limfatyczny",
+      "treatment_duration_minutes": 45,
+      "treatment_count": 5,
+      "paid_treatment_count": 4,
+      "free_treatment_count": 1,
+      "total_price": 640,
+      "currency": "PLN",
+      "validity_months": 3
+    },
+    {
+      "name": "Pakiet x3 – Masaż terapeutyczny pleców 45 min",
+      "service_name": "Masaż terapeutyczny pleców",
+      "treatment_duration_minutes": 45,
+      "treatment_count": 3,
+      "paid_treatment_count": 3,
+      "free_treatment_count": 0,
+      "total_price": 480,
+      "currency": "PLN",
+      "validity_months": 3
+    },
+    {
+      "name": "Pakiet 4+1 – Masaż ujędrniający bańką chińską 50 min",
+      "service_name": "Masaż ujędrniający bańką chińską",
+      "treatment_duration_minutes": 50,
+      "treatment_count": 5,
+      "paid_treatment_count": 4,
+      "free_treatment_count": 1,
+      "total_price": 680,
+      "currency": "PLN",
+      "validity_months": 3
+    }
+  ],
+  "booking": {
+    "methods": [
+      "Booksy",
+      "telefonicznie"
+    ],
+    "cancellation_deadline_hours": 24
+  },
+  "policies": {
+    "package_validity_months": 3,
+    "missed_package_appointment_forfeits_treatment": true
+  },
+  "website": {
+    "url": "https://angelikafizjo.github.io/fizjoterapia/",
+    "sections": {
+      "home": "https://angelikafizjo.github.io/fizjoterapia/#poczatek",
+      "about": "https://angelikafizjo.github.io/fizjoterapia/#o-mnie",
+      "services": "https://angelikafizjo.github.io/fizjoterapia/#uslugi",
+      "contact": "https://angelikafizjo.github.io/fizjoterapia/#kontakt",
+      "booking": "https://angelikafizjo.github.io/fizjoterapia/#rezerwacja"
+    }
+  }
+}

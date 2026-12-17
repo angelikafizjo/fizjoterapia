@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "npm run sync:business-info && tsc -b && vite build && node scripts/prerender.mjs",
+    "sync:business-info": "node scripts/generate-business-info.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },
